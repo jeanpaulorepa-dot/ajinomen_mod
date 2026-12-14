@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "ajinomen:fideos_crudos"
+  },
+  "result": "ajinomen:fideos_fritos",
+  "experience": 0.35,
+  "cookingtime": 200
+}

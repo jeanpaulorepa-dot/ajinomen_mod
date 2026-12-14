@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ajinomen:fideos_fritos"
+    },
+    {
+      "item": "ajinomen:sobre_camaron"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "ajinomen:ajinomen_camaron",
+    "count": 1
+  }
+}

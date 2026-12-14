@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="ajinomen"
+version="1.0.0"
+displayName="Ajinomen Mod"
+description="Sopas instantaneas Ajinomen en Minecraft: harina, fideos, sazonadores, sabores con efectos y un Super Ajinomen. Homenaje de fans."
+authors="Fan mod"
+
+[[dependencies.ajinomen]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ajinomen]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

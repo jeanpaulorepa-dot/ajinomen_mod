@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ajinomen:ajinomen_pollo"
+    },
+    {
+      "item": "ajinomen:ajinomen_carne"
+    },
+    {
+      "item": "ajinomen:ajinomen_oriental"
+    },
+    {
+      "item": "ajinomen:ajinomen_picante"
+    },
+    {
+      "item": "ajinomen:ajinomen_camaron"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    }
+  ],
+  "result": {
+    "item": "ajinomen:super_ajinomen",
+    "count": 1
+  }
+}

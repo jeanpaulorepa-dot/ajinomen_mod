@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ajinomen:harina"
+    },
+    {
+      "item": "ajinomen:harina"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "item": "ajinomen:fideos_crudos",
+    "count": 2
+  }
+}
